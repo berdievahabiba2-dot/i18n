@@ -1,0 +1,24 @@
+{
+  "nav": { "home": "Home", "products": "Products" },
+  "hero": {
+    "title": "Sewing machines for home and business",
+    "text": "Reliable machines at a good price with official warranty.",
+    "button": "View products"
+  },
+  "features": {
+    "quality": { "title": "Quality", "text": "Only trusted brands." },
+    "warranty": { "title": "Warranty", "text": "Up to 2 years warranty." },
+    "delivery": { "title": "Delivery", "text": "Across the country." }
+  },
+  "products": {
+    "title": "Our machines",
+    "buy": "Buy",
+    "currency": "TJS",
+    "items": {
+      "home": { "name": "Home machine", "text": "For simple tasks and repairs." },
+      "pro": { "name": "Professional machine", "text": "For studios and factories." },
+      "overlock": { "name": "Overlock", "text": "For finishing fabric edges." }
+    }
+  },
+  "footer": { "rights": "All rights reserved." }
+}
